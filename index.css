@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+p{
+    color: rgba(155, 252, 0, 0.968);
+    font-family: monospace;
+    border: 2px solid red;
+    font-size: 50px;
+}
